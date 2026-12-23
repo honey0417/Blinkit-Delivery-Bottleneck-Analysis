@@ -144,7 +144,7 @@ Evening | 1961 | 73.9 | 9.43 | 2.27 | 9
 Late night | 567 | 77.2 | 9.17 | 1.84 | 9
 Morning | 1081 | 76.8 | 9.24 | 2.04 | 9
 
-Lowest compliance hour: 18
+Lowest compliance hour: 23
 Highest compliance hour: 7
 
 ========== 5. ALL 32 CELLS ==========
